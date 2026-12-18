@@ -23,3 +23,6 @@ Estante digital interativa para reunir e acessar histórias autorais em um visua
 - **Hospedagem:** [Netlify](https://www.netlify.com/)
 
 ---
+
+👥 Autores
+Desenvolvido por Pedro Cunha Macedo
